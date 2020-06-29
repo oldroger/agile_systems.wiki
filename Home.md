@@ -1,0 +1,15 @@
+# Welcome to the Agile Systems Development wiki# 
+
+## Ideas to develop:
+* Problem vs. Solution space
+* Temporary vs. permanent artefacts (Where is my specification?)
+* How to handle traceblility in agile projects?
+* How to handle risk management in agile projects? --> Knowledge gaps
+* Two important pillars: Communication and Automation
+* Relationship between business case and MVP?
+* Functional vs. cross functional teams - stable vs. none stable teams
+* How backlog and it's items develop
+* Why politics destroy innovation and speed
+
+
+
