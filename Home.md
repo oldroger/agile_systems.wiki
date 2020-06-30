@@ -1,4 +1,4 @@
-# Welcome to the Agile Systems Development wiki# 
+# Welcome to the Agile Systems Development wiki
 
 ## Ideas to develop:
 * Problem vs. Solution space
