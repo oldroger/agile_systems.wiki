@@ -10,6 +10,10 @@
 * Functional vs. cross functional teams - stable vs. none stable teams
 * How backlog and it's items develop
 * Why politics destroy innovation and speed
+* combine TAM/FMC with story mapping ans product backlog: What is the best candidate for generating good stories?
+* what are the agile principles for systems? Could we take these from SAFe?
+* 
+*
 
 
 
