@@ -3,7 +3,7 @@
 ## Ideas to develop:
 * Problem vs. Solution space
 * Temporary vs. permanent artifacts (Where is my specification?)
-* How to handle traceablility in agile projects?
+* How to handle traceability in agile projects?
 * How to handle risk management in agile projects? --> Knowledge gaps
 * Two important pillars: Communication and Automation
 * Relationship between business case and MVP?
