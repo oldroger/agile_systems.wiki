@@ -14,6 +14,7 @@
 * what are the agile principles for systems? Could we take these from SAFe?
 * Are the culture of german engineers like electric engineering and mechanical engineering different as the SW-engineers?
 * What are the consequences concerning team buildung, etc. if the culture is different? 
+* Product Owner or Team Backlog Owner?
 
 
 
