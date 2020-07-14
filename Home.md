@@ -3,6 +3,7 @@
 ## Ideas to develop:
 * Problem vs. Solution space
 * Temporary vs. permanent artifacts (Where is my specification?)
+* Agile development and documents
 * How to handle traceability in agile projects?
 * How to handle risk management in agile projects? --> Knowledge gaps
 * Two important pillars: Communication and Automation
