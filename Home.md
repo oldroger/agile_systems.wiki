@@ -16,6 +16,6 @@
 * Are the culture of german engineers like electric engineering and mechanical engineering different as the SW-engineers?
 * What are the consequences concerning team buildung, etc. if the culture is different? 
 * Product Owner or Team Backlog Owner?
-
+* Agile in non agile environmen: PL/PM vs. SM/PO
 
 
