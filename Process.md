@@ -8,3 +8,7 @@ That is a point. This requires good creative workshops at the beginning, set-bas
 
 Longer time to demonstrate function – The time needed to demonstrate function is higher for hardware than for software.
 I disagree. With rapid prototyping methods it is even possible for hardware to be faster then software. Depending on what you want to show. But a design prototype of wood of an infusion pump can be made within one day. Functional prototypes of parts of the product similar fast by means of a 3D printer. Don't stick to your LaMus and FuMus. Build up what need to prove. The most critical things firs. 
+
+7. Higher cost of change – The cost of change is generally higher for hardware and gets worse as the project progresses. This is not the case for software.
+
+As explained above, if the SW architecture is bad you will have similar effects. But therefor mechanic engineers have processes like the PEP, see also point 2. Maybe the PEP can be much more LEAN:) 
