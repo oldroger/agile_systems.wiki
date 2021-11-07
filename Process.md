@@ -12,3 +12,7 @@ I disagree. With rapid prototyping methods it is even possible for hardware to b
 7. Higher cost of change – The cost of change is generally higher for hardware and gets worse as the project progresses. This is not the case for software.
 
 As explained above, if the SW architecture is bad you will have similar effects. But therefor mechanic engineers have processes like the PEP, see also point 2. Maybe the PEP can be much more LEAN:) 
+
+
+More secondary design activities – Hardware development requires the design of; 1) the product, 2) the manufacturing process, 3) the test equipment, 4) the supply chain, 5) the documents and 6) the management and integration of all the above.
+Depends. Besides point 2 and 4 all points also apply for pure software. For automotive software all points apply for firmware
