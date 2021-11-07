@@ -5,3 +5,6 @@ The agile manifesto states: "Deliver working software frequently, from a couple 
 4. Poor refactoring opportunities – Software is often refactored, rewritten to be made simpler. Redesigning hardware is usually more costly, and simplification is more time consuming.
 
 That is a point. This requires good creative workshops at the beginning, set-based concurrent development within feasibility phase, and a common commitment, what to deliver at the end of feasibility phase. See point 2. Again think of industrialization phase as a kind of sprint, which is also fix. 
+
+Longer time to demonstrate function – The time needed to demonstrate function is higher for hardware than for software.
+I disagree. With rapid prototyping methods it is even possible for hardware to be faster then software. Depending on what you want to show. But a design prototype of wood of an infusion pump can be made within one day. Functional prototypes of parts of the product similar fast by means of a 3D printer. Don't stick to your LaMus and FuMus. Build up what need to prove. The most critical things firs. 
