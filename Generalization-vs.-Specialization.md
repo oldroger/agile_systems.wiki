@@ -1,0 +1,3 @@
+5. Higher need for specialization – Hardware design generally requires specific domain knowledge and experience reducing the opportunity for other team member to “Swarm” and assist on tough issues as is often possible during software design.
+
+That is partly true. Whereas I made everything from configuring Databases to writing Linux drivers, you have hard to learn specialities for SW, too. Of course hardware is more specialized. But actually the agile team needs all competences needed to do it's job. And with time it should learn how to handle bottlenecks. In case one Scrum team can't do the whole job, you can use scaled agile frameworks to organize more teams. Furthermore Lean Principles show strategies how to tackle that fact.
