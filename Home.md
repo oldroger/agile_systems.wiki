@@ -17,5 +17,6 @@
 * What are the consequences concerning team buildung, etc. if the culture is different? 
 * Product Owner or Team Backlog Owner?
 * Agile in non agile environmen: PL/PM vs. SM/PO
+* Was mich an "agil" stört
 
 
