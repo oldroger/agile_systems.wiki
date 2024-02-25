@@ -18,5 +18,12 @@
 * Product Owner or Team Backlog Owner?
 * Agile in non agile environmen: PL/PM vs. SM/PO
 * Was mich an "agil" stört
+* Testen fängt bei der Architektur an
+* Schnelle TTM interdisziplinär (2 Phasen, concurrent development with Kappaplanung projektübergreifend)
+* Qualität ist teuer, keine Qualität ist noch teurer
+* Wie ROI von Testautomatisierung CI/CD berechnen
+* UI/UX vs. disruptive Ansätze
+* Fingerpointing: Wer über andere lästert
+* Kann eine Servant Leader gut führen?
 
 
