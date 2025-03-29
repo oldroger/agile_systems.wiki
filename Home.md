@@ -25,5 +25,6 @@
 * UI/UX vs. disruptive Ansätze
 * Fingerpointing: Wer über andere lästert
 * Kann eine Servant Leader gut führen?
+* Coding
 
 
